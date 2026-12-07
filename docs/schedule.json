@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-06T22:36:02.991Z",
+  "scrapedAt": "2026-12-07T05:53:08.476Z",
   "rinks": [
     {
       "id": "snoking",
@@ -31,9 +31,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 24,
-          "capacity": 300,
-          "spotsRemaining": 276,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -45,9 +45,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 61,
-          "capacity": 300,
-          "spotsRemaining": 239,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -59,9 +59,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 27,
-          "capacity": 300,
-          "spotsRemaining": 273,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -441,6 +441,20 @@
           "capacity": 300,
           "spotsRemaining": 293,
           "rinkId": "snoking"
+        },
+        {
+          "name": "December 12, 3:00pm - Sno-Skate Lane",
+          "date": "Dec 12 2026",
+          "start": "Dec 12 2026 3:00pm",
+          "end": null,
+          "startRaw": "3:00pm",
+          "endRaw": null,
+          "location": "Snoqualmie",
+          "price": 15,
+          "registered": 0,
+          "capacity": 300,
+          "spotsRemaining": 300,
+          "rinkId": "snoking"
         }
       ],
       "error": null
@@ -475,9 +489,9 @@
           "endRaw": "6:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 146,
-          "capacity": 288,
-          "spotsRemaining": 142,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "kraken"
         },
         {
@@ -489,9 +503,9 @@
           "endRaw": "1:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 2,
+          "registered": 4,
           "capacity": 300,
-          "spotsRemaining": 298,
+          "spotsRemaining": 296,
           "rinkId": "kraken"
         },
         {
@@ -503,9 +517,9 @@
           "endRaw": "4:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 3,
+          "registered": 7,
           "capacity": 300,
-          "spotsRemaining": 297,
+          "spotsRemaining": 293,
           "rinkId": "kraken"
         },
         {
@@ -574,8 +588,8 @@
           "location": "Kraken Community Iceplex",
           "price": 16.29,
           "registered": 22,
-          "capacity": 300,
-          "spotsRemaining": 278,
+          "capacity": 289,
+          "spotsRemaining": 267,
           "rinkId": "kraken"
         },
         {
@@ -587,9 +601,9 @@
           "endRaw": "10:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 2,
+          "registered": 4,
           "capacity": 300,
-          "spotsRemaining": 298,
+          "spotsRemaining": 296,
           "rinkId": "kraken"
         },
         {
@@ -615,9 +629,9 @@
           "endRaw": "4:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 11,
+          "registered": 18,
           "capacity": 300,
-          "spotsRemaining": 289,
+          "spotsRemaining": 282,
           "rinkId": "kraken"
         },
         {
@@ -629,9 +643,9 @@
           "endRaw": "7:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 7,
+          "registered": 9,
           "capacity": 300,
-          "spotsRemaining": 293,
+          "spotsRemaining": 291,
           "rinkId": "kraken"
         }
       ],
