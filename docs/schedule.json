@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-09T09:13:37.376Z",
+  "scrapedAt": "2026-12-10T02:13:24.528Z",
   "rinks": [
     {
       "id": "snoking",
@@ -17,9 +17,9 @@
           "endRaw": "11:30am",
           "location": "Kirkland",
           "price": 15,
-          "registered": 1,
-          "capacity": 300,
-          "spotsRemaining": 299,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -31,9 +31,9 @@
           "endRaw": "12:15pm",
           "location": "Renton",
           "price": 15,
-          "registered": 0,
-          "capacity": 300,
-          "spotsRemaining": 300,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -45,9 +45,9 @@
           "endRaw": "2:00pm",
           "location": "Renton",
           "price": 15,
-          "registered": 0,
-          "capacity": 300,
-          "spotsRemaining": 300,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -59,9 +59,9 @@
           "endRaw": "2:30pm",
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 0,
-          "capacity": 300,
-          "spotsRemaining": 300,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -129,9 +129,9 @@
           "endRaw": "2:30pm",
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 0,
+          "registered": 1,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 299,
           "rinkId": "snoking"
         },
         {
@@ -213,9 +213,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 6,
+          "registered": 7,
           "capacity": 300,
-          "spotsRemaining": 294,
+          "spotsRemaining": 293,
           "rinkId": "snoking"
         },
         {
@@ -227,9 +227,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 14,
+          "registered": 15,
           "capacity": 300,
-          "spotsRemaining": 286,
+          "spotsRemaining": 285,
           "rinkId": "snoking"
         },
         {
@@ -447,9 +447,9 @@
           "endRaw": "12:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 7,
-          "capacity": 300,
-          "spotsRemaining": 293,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "kraken"
         },
         {
@@ -461,9 +461,9 @@
           "endRaw": "12:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 0,
+          "registered": 4,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 296,
           "rinkId": "kraken"
         },
         {
@@ -475,9 +475,9 @@
           "endRaw": "1:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 1,
+          "registered": 2,
           "capacity": 300,
-          "spotsRemaining": 299,
+          "spotsRemaining": 298,
           "rinkId": "kraken"
         },
         {
@@ -489,9 +489,9 @@
           "endRaw": "7:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 24,
+          "registered": 27,
           "capacity": 289,
-          "spotsRemaining": 265,
+          "spotsRemaining": 262,
           "rinkId": "kraken"
         },
         {
@@ -517,9 +517,9 @@
           "endRaw": "2:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 30,
+          "registered": 34,
           "capacity": 300,
-          "spotsRemaining": 270,
+          "spotsRemaining": 266,
           "rinkId": "kraken"
         },
         {
@@ -531,9 +531,9 @@
           "endRaw": "4:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 25,
+          "registered": 29,
           "capacity": 300,
-          "spotsRemaining": 275,
+          "spotsRemaining": 271,
           "rinkId": "kraken"
         },
         {
@@ -545,9 +545,9 @@
           "endRaw": "7:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 16,
+          "registered": 17,
           "capacity": 300,
-          "spotsRemaining": 284,
+          "spotsRemaining": 283,
           "rinkId": "kraken"
         },
         {
@@ -559,9 +559,9 @@
           "endRaw": "1:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 25,
+          "registered": 36,
           "capacity": 288,
-          "spotsRemaining": 263,
+          "spotsRemaining": 252,
           "rinkId": "kraken"
         },
         {
@@ -573,9 +573,9 @@
           "endRaw": "6:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 29,
+          "registered": 31,
           "capacity": 288,
-          "spotsRemaining": 259,
+          "spotsRemaining": 257,
           "rinkId": "kraken"
         },
         {
@@ -587,9 +587,9 @@
           "endRaw": "12:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 2,
+          "registered": 1,
           "capacity": 300,
-          "spotsRemaining": 298,
+          "spotsRemaining": 299,
           "rinkId": "kraken"
         },
         {
@@ -601,9 +601,9 @@
           "endRaw": "4:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 20,
+          "registered": 22,
           "capacity": 300,
-          "spotsRemaining": 280,
+          "spotsRemaining": 278,
           "rinkId": "kraken"
         },
         {
