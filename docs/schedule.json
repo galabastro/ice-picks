@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-12T23:37:44.132Z",
+  "scrapedAt": "2026-12-13T11:21:52.346Z",
   "rinks": [
     {
       "id": "snoking",
@@ -9,48 +9,6 @@
       "url": "https://apps.daysmartrecreation.com/dash/x/#/online/snoking/event-registration?event_types=12&program_types=3",
       "sessions": [
         {
-          "name": "December 12, 1:00pm - Sno-Skate Lane",
-          "date": "Dec 12 2026",
-          "start": "Dec 12 2026 1:00pm",
-          "end": null,
-          "startRaw": "1:00pm",
-          "endRaw": null,
-          "location": "Kirkland",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 12, 3:00pm - Sno-Skate Lane",
-          "date": "Dec 12 2026",
-          "start": "Dec 12 2026 3:00pm",
-          "end": null,
-          "startRaw": "3:00pm",
-          "endRaw": null,
-          "location": "Snoqualmie",
-          "price": 15,
-          "registered": 89,
-          "capacity": 300,
-          "spotsRemaining": 211,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 12, 3:00pm - Sno-Skate Lane",
-          "date": "Dec 12 2026",
-          "start": "Dec 12 2026 3:00pm",
-          "end": null,
-          "startRaw": "3:00pm",
-          "endRaw": null,
-          "location": "Snoqualmie",
-          "price": 15,
-          "registered": 1,
-          "capacity": 300,
-          "spotsRemaining": 299,
-          "rinkId": "snoking"
-        },
-        {
           "name": "December 13, 1:30pm - Sno-Skate Lane",
           "date": "Dec 13 2026",
           "start": "Dec 13 2026 1:30pm",
@@ -59,9 +17,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 23,
+          "registered": 27,
           "capacity": 300,
-          "spotsRemaining": 277,
+          "spotsRemaining": 273,
           "rinkId": "snoking"
         },
         {
@@ -73,9 +31,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 28,
+          "registered": 47,
           "capacity": 230,
-          "spotsRemaining": 202,
+          "spotsRemaining": 183,
           "rinkId": "snoking"
         },
         {
@@ -413,6 +371,48 @@
           "capacity": 300,
           "spotsRemaining": 300,
           "rinkId": "snoking"
+        },
+        {
+          "name": "December 19, 1:00pm - Sno-Skate Lane",
+          "date": "Dec 19 2026",
+          "start": "Dec 19 2026 1:00pm",
+          "end": null,
+          "startRaw": "1:00pm",
+          "endRaw": null,
+          "location": "Kirkland",
+          "price": 15,
+          "registered": 0,
+          "capacity": 300,
+          "spotsRemaining": 300,
+          "rinkId": "snoking"
+        },
+        {
+          "name": "December 19, 1:45pm - Sno-Skate Lane",
+          "date": "Dec 19 2026",
+          "start": "Dec 19 2026 1:45pm",
+          "end": null,
+          "startRaw": "1:45pm",
+          "endRaw": null,
+          "location": "Renton",
+          "price": 15,
+          "registered": 15,
+          "capacity": 300,
+          "spotsRemaining": 285,
+          "rinkId": "snoking"
+        },
+        {
+          "name": "December 19, 3:00pm - Sno-Skate Lane",
+          "date": "Dec 19 2026",
+          "start": "Dec 19 2026 3:00pm",
+          "end": null,
+          "startRaw": "3:00pm",
+          "endRaw": null,
+          "location": "Snoqualmie",
+          "price": 15,
+          "registered": 2,
+          "capacity": 300,
+          "spotsRemaining": 298,
+          "rinkId": "snoking"
         }
       ],
       "error": null
@@ -425,48 +425,6 @@
       "url": "https://apps.daysmartrecreation.com/dash/x/#/online/kraken/event-registration?sport_ids=30",
       "sessions": [
         {
-          "name": "Public Skate Saturdays",
-          "date": "Dec 12 2026",
-          "start": "Dec 12 2026 12:45pm",
-          "end": "Dec 12 2026 2:15pm",
-          "startRaw": "12:45pm",
-          "endRaw": "2:15pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Public Skate Saturdays",
-          "date": "Dec 12 2026",
-          "start": "Dec 12 2026 3:15pm",
-          "end": "Dec 12 2026 4:45pm",
-          "startRaw": "3:15pm",
-          "endRaw": "4:45pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": 261,
-          "capacity": 275,
-          "spotsRemaining": 14,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Public Skate Saturdays",
-          "date": "Dec 12 2026",
-          "start": "Dec 12 2026 6:15pm",
-          "end": "Dec 12 2026 7:45pm",
-          "startRaw": "6:15pm",
-          "endRaw": "7:45pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": 70,
-          "capacity": 300,
-          "spotsRemaining": 230,
-          "rinkId": "kraken"
-        },
-        {
           "name": "Public Skate Sundays",
           "date": "Dec 13 2026",
           "start": "Dec 13 2026 12:00pm",
@@ -475,9 +433,9 @@
           "endRaw": "1:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 86,
+          "registered": 108,
           "capacity": 288,
-          "spotsRemaining": 202,
+          "spotsRemaining": 180,
           "rinkId": "kraken"
         },
         {
@@ -489,9 +447,9 @@
           "endRaw": "6:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 58,
+          "registered": 76,
           "capacity": 288,
-          "spotsRemaining": 230,
+          "spotsRemaining": 212,
           "rinkId": "kraken"
         },
         {
@@ -559,9 +517,9 @@
           "endRaw": "12:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 6,
+          "registered": 8,
           "capacity": 300,
-          "spotsRemaining": 294,
+          "spotsRemaining": 292,
           "rinkId": "kraken"
         },
         {
@@ -601,9 +559,9 @@
           "endRaw": "7:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 7,
+          "registered": 8,
           "capacity": 288,
-          "spotsRemaining": 281,
+          "spotsRemaining": 280,
           "rinkId": "kraken"
         },
         {
@@ -613,6 +571,48 @@
           "end": "Dec 18 2026 10:15pm",
           "startRaw": "8:45pm",
           "endRaw": "10:15pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 6,
+          "capacity": 300,
+          "spotsRemaining": 294,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Sat 12/19",
+          "date": "Dec 19 2026",
+          "start": "Dec 19 2026 12:45pm",
+          "end": "Dec 19 2026 2:15pm",
+          "startRaw": "12:45pm",
+          "endRaw": "2:15pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 22,
+          "capacity": 300,
+          "spotsRemaining": 278,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Sat 12/19",
+          "date": "Dec 19 2026",
+          "start": "Dec 19 2026 3:15pm",
+          "end": "Dec 19 2026 4:45pm",
+          "startRaw": "3:15pm",
+          "endRaw": "4:45pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 34,
+          "capacity": 288,
+          "spotsRemaining": 254,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Sat 12/19",
+          "date": "Dec 19 2026",
+          "start": "Dec 19 2026 6:15pm",
+          "end": "Dec 19 2026 8:00pm",
+          "startRaw": "6:15pm",
+          "endRaw": "8:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
           "registered": 6,
