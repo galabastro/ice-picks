@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-22T05:16:57.015Z",
+  "scrapedAt": "2026-12-22T15:30:19.786Z",
   "rinks": [
     {
       "id": "snoking",
@@ -18,62 +18,6 @@
       "url": "https://apps.daysmartrecreation.com/dash/x/#/online/kraken/event-registration?sport_ids=30",
       "sessions": [
         {
-          "name": "Holiday Public Skates Mon 12/21",
-          "date": "Dec 21 2026",
-          "start": "Dec 21 2026 12:45pm",
-          "end": "Dec 21 2026 2:15pm",
-          "startRaw": "12:45pm",
-          "endRaw": "2:15pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Holiday Public Skates Mon 12/21",
-          "date": "Dec 21 2026",
-          "start": "Dec 21 2026 3:00pm",
-          "end": "Dec 21 2026 4:30pm",
-          "startRaw": "3:00pm",
-          "endRaw": "4:30pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Holiday Public Skates Mon 12/21",
-          "date": "Dec 21 2026",
-          "start": "Dec 21 2026 5:15pm",
-          "end": "Dec 21 2026 7:00pm",
-          "startRaw": "5:15pm",
-          "endRaw": "7:00pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Holiday Public Skates Mon 12/21",
-          "date": "Dec 21 2026",
-          "start": "Dec 21 2026 7:45pm",
-          "end": "Dec 21 2026 9:15pm",
-          "startRaw": "7:45pm",
-          "endRaw": "9:15pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "kraken"
-        },
-        {
           "name": "2026 KYHA Santa Skate",
           "date": "Dec 22 2026",
           "start": "Dec 22 2026 10:30am",
@@ -82,9 +26,9 @@
           "endRaw": "12:00pm",
           "location": "Kraken Community Iceplex",
           "price": 35,
-          "registered": 40,
+          "registered": 43,
           "capacity": 200,
-          "spotsRemaining": 160,
+          "spotsRemaining": 157,
           "rinkId": "kraken"
         },
         {
@@ -110,9 +54,9 @@
           "endRaw": "12:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 64,
+          "registered": 75,
           "capacity": 300,
-          "spotsRemaining": 236,
+          "spotsRemaining": 225,
           "rinkId": "kraken"
         },
         {
@@ -124,9 +68,9 @@
           "endRaw": "3:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 54,
+          "registered": 66,
           "capacity": 300,
-          "spotsRemaining": 246,
+          "spotsRemaining": 234,
           "rinkId": "kraken"
         },
         {
@@ -138,9 +82,9 @@
           "endRaw": "5:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 18,
+          "registered": 21,
           "capacity": 300,
-          "spotsRemaining": 282,
+          "spotsRemaining": 279,
           "rinkId": "kraken"
         },
         {
@@ -152,9 +96,9 @@
           "endRaw": "8:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 26,
+          "registered": 27,
           "capacity": 300,
-          "spotsRemaining": 274,
+          "spotsRemaining": 273,
           "rinkId": "kraken"
         },
         {
@@ -180,9 +124,9 @@
           "endRaw": "1:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 46,
+          "registered": 47,
           "capacity": 300,
-          "spotsRemaining": 254,
+          "spotsRemaining": 253,
           "rinkId": "kraken"
         },
         {
@@ -194,9 +138,9 @@
           "endRaw": "3:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 24,
+          "registered": 25,
           "capacity": 300,
-          "spotsRemaining": 276,
+          "spotsRemaining": 275,
           "rinkId": "kraken"
         },
         {
@@ -208,9 +152,9 @@
           "endRaw": "6:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 7,
+          "registered": 9,
           "capacity": 290,
-          "spotsRemaining": 283,
+          "spotsRemaining": 281,
           "rinkId": "kraken"
         },
         {
@@ -264,9 +208,65 @@
           "endRaw": "4:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 26,
+          "registered": 32,
           "capacity": 300,
-          "spotsRemaining": 274,
+          "spotsRemaining": 268,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Sat 12/26",
+          "date": "Dec 26 2026",
+          "start": "Dec 26 2026 10:15am",
+          "end": "Dec 26 2026 12:00pm",
+          "startRaw": "10:15am",
+          "endRaw": "12:00pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 2,
+          "capacity": 300,
+          "spotsRemaining": 298,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Sat 12/26",
+          "date": "Dec 26 2026",
+          "start": "Dec 26 2026 12:45pm",
+          "end": "Dec 26 2026 2:30pm",
+          "startRaw": "12:45pm",
+          "endRaw": "2:30pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 25,
+          "capacity": 300,
+          "spotsRemaining": 275,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Sat 12/26",
+          "date": "Dec 26 2026",
+          "start": "Dec 26 2026 3:15pm",
+          "end": "Dec 26 2026 5:00pm",
+          "startRaw": "3:15pm",
+          "endRaw": "5:00pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 17,
+          "capacity": 300,
+          "spotsRemaining": 283,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Sat 12/26",
+          "date": "Dec 26 2026",
+          "start": "Dec 26 2026 5:45pm",
+          "end": "Dec 26 2026 7:30pm",
+          "startRaw": "5:45pm",
+          "endRaw": "7:30pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 3,
+          "capacity": 300,
+          "spotsRemaining": 297,
           "rinkId": "kraken"
         },
         {
@@ -316,6 +316,62 @@
           "date": "Dec 27 2026",
           "start": "Dec 27 2026 7:00pm",
           "end": "Dec 27 2026 8:45pm",
+          "startRaw": "7:00pm",
+          "endRaw": "8:45pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 0,
+          "capacity": 300,
+          "spotsRemaining": 300,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 11:30am",
+          "end": "Dec 28 2026 1:15pm",
+          "startRaw": "11:30am",
+          "endRaw": "1:15pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 2,
+          "capacity": 300,
+          "spotsRemaining": 298,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 2:00pm",
+          "end": "Dec 28 2026 3:45pm",
+          "startRaw": "2:00pm",
+          "endRaw": "3:45pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 6,
+          "capacity": 300,
+          "spotsRemaining": 294,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 4:30pm",
+          "end": "Dec 28 2026 6:15pm",
+          "startRaw": "4:30pm",
+          "endRaw": "6:15pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 2,
+          "capacity": 300,
+          "spotsRemaining": 298,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 7:00pm",
+          "end": "Dec 28 2026 8:45pm",
           "startRaw": "7:00pm",
           "endRaw": "8:45pm",
           "location": "Kraken Community Iceplex",
