@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-22T21:17:26.210Z",
+  "scrapedAt": "2026-12-23T04:33:33.592Z",
   "rinks": [
     {
       "id": "snoking",
@@ -59,9 +59,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 26,
-          "capacity": 300,
-          "spotsRemaining": 274,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -73,9 +73,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 68,
-          "capacity": 300,
-          "spotsRemaining": 232,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -87,9 +87,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 43,
-          "capacity": 300,
-          "spotsRemaining": 257,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -101,9 +101,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 19,
-          "capacity": 300,
-          "spotsRemaining": 281,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -115,9 +115,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 17,
-          "capacity": 300,
-          "spotsRemaining": 283,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -129,9 +129,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 8,
-          "capacity": 300,
-          "spotsRemaining": 292,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -143,9 +143,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 4,
-          "capacity": 300,
-          "spotsRemaining": 296,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -157,9 +157,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 10,
-          "capacity": 300,
-          "spotsRemaining": 290,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -171,9 +171,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 16,
-          "capacity": 300,
-          "spotsRemaining": 284,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "snoking"
         },
         {
@@ -185,9 +185,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 0,
+          "registered": 9,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 291,
           "rinkId": "snoking"
         },
         {
@@ -199,9 +199,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 0,
+          "registered": 5,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 295,
           "rinkId": "snoking"
         },
         {
@@ -213,9 +213,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 0,
+          "registered": 5,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 295,
           "rinkId": "snoking"
         },
         {
@@ -241,9 +241,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 5,
+          "registered": 9,
           "capacity": 300,
-          "spotsRemaining": 295,
+          "spotsRemaining": 291,
           "rinkId": "snoking"
         },
         {
@@ -255,9 +255,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 11,
+          "registered": 23,
           "capacity": 300,
-          "spotsRemaining": 289,
+          "spotsRemaining": 277,
           "rinkId": "snoking"
         },
         {
@@ -269,9 +269,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 7,
+          "registered": 13,
           "capacity": 300,
-          "spotsRemaining": 293,
+          "spotsRemaining": 287,
           "rinkId": "snoking"
         },
         {
@@ -325,9 +325,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 0,
+          "registered": 3,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 297,
           "rinkId": "snoking"
         },
         {
@@ -395,9 +395,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 0,
+          "registered": 4,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 296,
           "rinkId": "snoking"
         },
         {
@@ -465,9 +465,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 7,
+          "registered": 19,
           "capacity": 300,
-          "spotsRemaining": 293,
+          "spotsRemaining": 281,
           "rinkId": "snoking"
         },
         {
@@ -633,9 +633,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 0,
+          "registered": 2,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 298,
           "rinkId": "snoking"
         },
         {
@@ -965,9 +965,9 @@
           "endRaw": "3:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 191,
-          "capacity": 300,
-          "spotsRemaining": 109,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "kraken"
         },
         {
@@ -979,9 +979,9 @@
           "endRaw": "5:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 56,
-          "capacity": 300,
-          "spotsRemaining": 244,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "kraken"
         },
         {
@@ -993,9 +993,9 @@
           "endRaw": "8:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 32,
-          "capacity": 300,
-          "spotsRemaining": 268,
+          "registered": null,
+          "capacity": null,
+          "spotsRemaining": null,
           "rinkId": "kraken"
         },
         {
@@ -1007,9 +1007,9 @@
           "endRaw": "11:00am",
           "location": "Kraken Community Iceplex",
           "price": 10.85,
-          "registered": 21,
+          "registered": 24,
           "capacity": 100,
-          "spotsRemaining": 79,
+          "spotsRemaining": 76,
           "rinkId": "kraken"
         },
         {
@@ -1021,9 +1021,9 @@
           "endRaw": "1:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 58,
+          "registered": 79,
           "capacity": 300,
-          "spotsRemaining": 242,
+          "spotsRemaining": 221,
           "rinkId": "kraken"
         },
         {
@@ -1035,9 +1035,9 @@
           "endRaw": "3:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 39,
+          "registered": 60,
           "capacity": 300,
-          "spotsRemaining": 261,
+          "spotsRemaining": 240,
           "rinkId": "kraken"
         },
         {
@@ -1049,9 +1049,9 @@
           "endRaw": "6:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 18,
+          "registered": 27,
           "capacity": 290,
-          "spotsRemaining": 272,
+          "spotsRemaining": 263,
           "rinkId": "kraken"
         },
         {
@@ -1063,9 +1063,9 @@
           "endRaw": "8:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 7,
+          "registered": 19,
           "capacity": 300,
-          "spotsRemaining": 293,
+          "spotsRemaining": 281,
           "rinkId": "kraken"
         },
         {
@@ -1077,9 +1077,9 @@
           "endRaw": "11:15am",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 32,
+          "registered": 36,
           "capacity": 300,
-          "spotsRemaining": 268,
+          "spotsRemaining": 264,
           "rinkId": "kraken"
         },
         {
@@ -1091,9 +1091,9 @@
           "endRaw": "1:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 37,
+          "registered": 39,
           "capacity": 300,
-          "spotsRemaining": 263,
+          "spotsRemaining": 261,
           "rinkId": "kraken"
         },
         {
@@ -1105,9 +1105,9 @@
           "endRaw": "4:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 32,
+          "registered": 36,
           "capacity": 300,
-          "spotsRemaining": 268,
+          "spotsRemaining": 264,
           "rinkId": "kraken"
         },
         {
@@ -1147,9 +1147,9 @@
           "endRaw": "5:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 17,
+          "registered": 22,
           "capacity": 300,
-          "spotsRemaining": 283,
+          "spotsRemaining": 278,
           "rinkId": "kraken"
         },
         {
@@ -1189,9 +1189,9 @@
           "endRaw": "2:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 12,
+          "registered": 20,
           "capacity": 300,
-          "spotsRemaining": 288,
+          "spotsRemaining": 280,
           "rinkId": "kraken"
         },
         {
@@ -1213,6 +1213,62 @@
           "date": "Dec 27 2026",
           "start": "Dec 27 2026 7:00pm",
           "end": "Dec 27 2026 8:45pm",
+          "startRaw": "7:00pm",
+          "endRaw": "8:45pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 0,
+          "capacity": 300,
+          "spotsRemaining": 300,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 11:30am",
+          "end": "Dec 28 2026 1:15pm",
+          "startRaw": "11:30am",
+          "endRaw": "1:15pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 2,
+          "capacity": 300,
+          "spotsRemaining": 298,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 2:00pm",
+          "end": "Dec 28 2026 3:45pm",
+          "startRaw": "2:00pm",
+          "endRaw": "3:45pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 9,
+          "capacity": 300,
+          "spotsRemaining": 291,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 4:30pm",
+          "end": "Dec 28 2026 6:15pm",
+          "startRaw": "4:30pm",
+          "endRaw": "6:15pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 2,
+          "capacity": 300,
+          "spotsRemaining": 298,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Holiday Public Skates Mon 12/28",
+          "date": "Dec 28 2026",
+          "start": "Dec 28 2026 7:00pm",
+          "end": "Dec 28 2026 8:45pm",
           "startRaw": "7:00pm",
           "endRaw": "8:45pm",
           "location": "Kraken Community Iceplex",
