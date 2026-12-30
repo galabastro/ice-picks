@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-30T01:08:06.112Z",
+  "scrapedAt": "2026-12-30T11:30:05.645Z",
   "rinks": [
     {
       "id": "snoking",
@@ -9,174 +9,6 @@
       "url": "https://apps.daysmartrecreation.com/dash/x/#/online/snoking/event-registration?event_types=12&program_types=3",
       "sessions": [
         {
-          "name": "December 29, 10:00am - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 10:00am",
-          "end": null,
-          "startRaw": "10:00am",
-          "endRaw": null,
-          "location": "Kirkland",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 10:00am - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 10:00am",
-          "end": null,
-          "startRaw": "10:00am",
-          "endRaw": null,
-          "location": "Snoqualmie",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 10:00am - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 10:00am",
-          "end": null,
-          "startRaw": "10:00am",
-          "endRaw": null,
-          "location": "Renton",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 12:15pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 12:15pm",
-          "end": null,
-          "startRaw": "12:15pm",
-          "endRaw": null,
-          "location": "Snoqualmie",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 12:30pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 12:30pm",
-          "end": null,
-          "startRaw": "12:30pm",
-          "endRaw": null,
-          "location": "Kirkland",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 12:30pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 12:30pm",
-          "end": null,
-          "startRaw": "12:30pm",
-          "endRaw": null,
-          "location": "Renton",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 2:30pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 2:30pm",
-          "end": null,
-          "startRaw": "2:30pm",
-          "endRaw": null,
-          "location": "Snoqualmie",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 3:00pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 3:00pm",
-          "end": null,
-          "startRaw": "3:00pm",
-          "endRaw": null,
-          "location": "Kirkland",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 3:00pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 3:00pm",
-          "end": null,
-          "startRaw": "3:00pm",
-          "endRaw": null,
-          "location": "Renton",
-          "price": 15,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 5:00pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 5:00pm",
-          "end": null,
-          "startRaw": "5:00pm",
-          "endRaw": null,
-          "location": "Kirkland",
-          "price": 15,
-          "registered": 63,
-          "capacity": 300,
-          "spotsRemaining": 237,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 5:00pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 5:00pm",
-          "end": null,
-          "startRaw": "5:00pm",
-          "endRaw": null,
-          "location": "Renton",
-          "price": 15,
-          "registered": 35,
-          "capacity": 300,
-          "spotsRemaining": 265,
-          "rinkId": "snoking"
-        },
-        {
-          "name": "December 29, 4:45pm - Sno-Skate Lane",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 4:45pm",
-          "end": null,
-          "startRaw": "4:45pm",
-          "endRaw": null,
-          "location": "Snoqualmie",
-          "price": 15,
-          "registered": 21,
-          "capacity": 300,
-          "spotsRemaining": 279,
-          "rinkId": "snoking"
-        },
-        {
           "name": "December 30, 10:00am - Sno-Skate Lane",
           "date": "Dec 30 2026",
           "start": "Dec 30 2026 10:00am",
@@ -185,9 +17,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 10,
+          "registered": 18,
           "capacity": 300,
-          "spotsRemaining": 290,
+          "spotsRemaining": 282,
           "rinkId": "snoking"
         },
         {
@@ -199,9 +31,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 4,
+          "registered": 8,
           "capacity": 300,
-          "spotsRemaining": 296,
+          "spotsRemaining": 292,
           "rinkId": "snoking"
         },
         {
@@ -213,9 +45,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 7,
+          "registered": 30,
           "capacity": 300,
-          "spotsRemaining": 293,
+          "spotsRemaining": 270,
           "rinkId": "snoking"
         },
         {
@@ -227,9 +59,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 2,
+          "registered": 5,
           "capacity": 300,
-          "spotsRemaining": 298,
+          "spotsRemaining": 295,
           "rinkId": "snoking"
         },
         {
@@ -241,9 +73,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 40,
+          "registered": 58,
           "capacity": 300,
-          "spotsRemaining": 260,
+          "spotsRemaining": 242,
           "rinkId": "snoking"
         },
         {
@@ -255,9 +87,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 4,
+          "registered": 22,
           "capacity": 300,
-          "spotsRemaining": 296,
+          "spotsRemaining": 278,
           "rinkId": "snoking"
         },
         {
@@ -269,9 +101,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 3,
+          "registered": 9,
           "capacity": 300,
-          "spotsRemaining": 297,
+          "spotsRemaining": 291,
           "rinkId": "snoking"
         },
         {
@@ -283,9 +115,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 3,
+          "registered": 6,
           "capacity": 300,
-          "spotsRemaining": 297,
+          "spotsRemaining": 294,
           "rinkId": "snoking"
         },
         {
@@ -297,9 +129,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 3,
+          "registered": 5,
           "capacity": 300,
-          "spotsRemaining": 297,
+          "spotsRemaining": 295,
           "rinkId": "snoking"
         },
         {
@@ -325,9 +157,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 0,
+          "registered": 5,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 295,
           "rinkId": "snoking"
         },
         {
@@ -367,9 +199,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 2,
+          "registered": 6,
           "capacity": 300,
-          "spotsRemaining": 298,
+          "spotsRemaining": 294,
           "rinkId": "snoking"
         },
         {
@@ -395,9 +227,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 3,
+          "registered": 4,
           "capacity": 300,
-          "spotsRemaining": 297,
+          "spotsRemaining": 296,
           "rinkId": "snoking"
         },
         {
@@ -409,9 +241,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 0,
+          "registered": 1,
           "capacity": 300,
-          "spotsRemaining": 300,
+          "spotsRemaining": 299,
           "rinkId": "snoking"
         },
         {
@@ -423,9 +255,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 15,
+          "registered": 16,
           "capacity": 300,
-          "spotsRemaining": 285,
+          "spotsRemaining": 284,
           "rinkId": "snoking"
         },
         {
@@ -479,9 +311,9 @@
           "endRaw": null,
           "location": "Snoqualmie",
           "price": 15,
-          "registered": 0,
+          "registered": 2,
           "capacity": 400,
-          "spotsRemaining": 400,
+          "spotsRemaining": 398,
           "rinkId": "snoking"
         },
         {
@@ -507,9 +339,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 5,
+          "registered": 6,
           "capacity": 400,
-          "spotsRemaining": 395,
+          "spotsRemaining": 394,
           "rinkId": "snoking"
         },
         {
@@ -549,9 +381,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 2,
+          "registered": 3,
           "capacity": 400,
-          "spotsRemaining": 398,
+          "spotsRemaining": 397,
           "rinkId": "snoking"
         },
         {
@@ -577,9 +409,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 2,
+          "registered": 3,
           "capacity": 400,
-          "spotsRemaining": 398,
+          "spotsRemaining": 397,
           "rinkId": "snoking"
         },
         {
@@ -745,9 +577,9 @@
           "endRaw": null,
           "location": "Renton",
           "price": 15,
-          "registered": 0,
+          "registered": 1,
           "capacity": 400,
-          "spotsRemaining": 400,
+          "spotsRemaining": 399,
           "rinkId": "snoking"
         },
         {
@@ -829,9 +661,9 @@
           "endRaw": null,
           "location": "Kirkland",
           "price": 15,
-          "registered": 0,
+          "registered": 1,
           "capacity": 400,
-          "spotsRemaining": 400,
+          "spotsRemaining": 399,
           "rinkId": "snoking"
         },
         {
@@ -959,6 +791,90 @@
           "capacity": 400,
           "spotsRemaining": 400,
           "rinkId": "snoking"
+        },
+        {
+          "name": "Public Skate",
+          "date": "Jan 5 2027",
+          "start": "Jan 5 2027 9:15am",
+          "end": "Jan 5 2027 10:45am",
+          "startRaw": "9:15am",
+          "endRaw": "10:45am",
+          "location": "Renton",
+          "price": 15,
+          "registered": 0,
+          "capacity": 400,
+          "spotsRemaining": 400,
+          "rinkId": "snoking"
+        },
+        {
+          "name": "Public Skate",
+          "date": "Jan 5 2027",
+          "start": "Jan 5 2027 10:45am",
+          "end": "Jan 5 2027 12:15pm",
+          "startRaw": "10:45am",
+          "endRaw": "12:15pm",
+          "location": "Renton",
+          "price": 15,
+          "registered": 0,
+          "capacity": 400,
+          "spotsRemaining": 400,
+          "rinkId": "snoking"
+        },
+        {
+          "name": "Public Skate",
+          "date": "Jan 5 2027",
+          "start": "Jan 5 2027 11:45am",
+          "end": "Jan 5 2027 1:00pm",
+          "startRaw": "11:45am",
+          "endRaw": "1:00pm",
+          "location": "Kirkland",
+          "price": 15,
+          "registered": 0,
+          "capacity": 400,
+          "spotsRemaining": 400,
+          "rinkId": "snoking"
+        },
+        {
+          "name": "Public Skate",
+          "date": "Jan 5 2027",
+          "start": "Jan 5 2027 12:15pm",
+          "end": "Jan 5 2027 1:30pm",
+          "startRaw": "12:15pm",
+          "endRaw": "1:30pm",
+          "location": "Renton",
+          "price": 15,
+          "registered": 0,
+          "capacity": 400,
+          "spotsRemaining": 400,
+          "rinkId": "snoking"
+        },
+        {
+          "name": "Public Skate",
+          "date": "Jan 5 2027",
+          "start": "Jan 5 2027 1:00pm",
+          "end": "Jan 5 2027 2:30pm",
+          "startRaw": "1:00pm",
+          "endRaw": "2:30pm",
+          "location": "Snoqualmie",
+          "price": 15,
+          "registered": 0,
+          "capacity": 400,
+          "spotsRemaining": 400,
+          "rinkId": "snoking"
+        },
+        {
+          "name": "Public Skate",
+          "date": "Jan 5 2027",
+          "start": "Jan 5 2027 1:15pm",
+          "end": "Jan 5 2027 2:30pm",
+          "startRaw": "1:15pm",
+          "endRaw": "2:30pm",
+          "location": "Kirkland",
+          "price": 15,
+          "registered": 0,
+          "capacity": 400,
+          "spotsRemaining": 400,
+          "rinkId": "snoking"
         }
       ],
       "error": null
@@ -971,62 +887,6 @@
       "url": "https://apps.daysmartrecreation.com/dash/x/#/online/kraken/event-registration?sport_ids=30",
       "sessions": [
         {
-          "name": "Holiday Public Skates Tues 12/29",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 11:15am",
-          "end": "Dec 29 2026 12:45pm",
-          "startRaw": "11:15am",
-          "endRaw": "12:45pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Holiday Public Skates Tues 12/29",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 1:30pm",
-          "end": "Dec 29 2026 3:15pm",
-          "startRaw": "1:30pm",
-          "endRaw": "3:15pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": null,
-          "capacity": null,
-          "spotsRemaining": null,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Holiday Public Skates Tues 12/29",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 4:00pm",
-          "end": "Dec 29 2026 5:45pm",
-          "startRaw": "4:00pm",
-          "endRaw": "5:45pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": 282,
-          "capacity": 300,
-          "spotsRemaining": 18,
-          "rinkId": "kraken"
-        },
-        {
-          "name": "Kraken Skate & Watch 12/29 vs. Flyers",
-          "date": "Dec 29 2026",
-          "start": "Dec 29 2026 6:30pm",
-          "end": "Dec 29 2026 9:15pm",
-          "startRaw": "6:30pm",
-          "endRaw": "9:15pm",
-          "location": "Kraken Community Iceplex",
-          "price": 16.29,
-          "registered": 70,
-          "capacity": 300,
-          "spotsRemaining": 230,
-          "rinkId": "kraken"
-        },
-        {
           "name": "Sensory Public Skate",
           "date": "Dec 30 2026",
           "start": "Dec 30 2026 9:15am",
@@ -1035,9 +895,9 @@
           "endRaw": "10:30am",
           "location": "Kraken Community Iceplex",
           "price": 10.85,
-          "registered": 28,
+          "registered": 55,
           "capacity": 100,
-          "spotsRemaining": 72,
+          "spotsRemaining": 45,
           "rinkId": "kraken"
         },
         {
@@ -1049,9 +909,9 @@
           "endRaw": "12:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 68,
+          "registered": 115,
           "capacity": 300,
-          "spotsRemaining": 232,
+          "spotsRemaining": 185,
           "rinkId": "kraken"
         },
         {
@@ -1063,9 +923,9 @@
           "endRaw": "3:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 39,
+          "registered": 79,
           "capacity": 300,
-          "spotsRemaining": 261,
+          "spotsRemaining": 221,
           "rinkId": "kraken"
         },
         {
@@ -1077,9 +937,9 @@
           "endRaw": "5:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 46,
+          "registered": 56,
           "capacity": 300,
-          "spotsRemaining": 254,
+          "spotsRemaining": 244,
           "rinkId": "kraken"
         },
         {
@@ -1091,9 +951,9 @@
           "endRaw": "8:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 29,
+          "registered": 37,
           "capacity": 200,
-          "spotsRemaining": 171,
+          "spotsRemaining": 163,
           "rinkId": "kraken"
         },
         {
@@ -1105,9 +965,9 @@
           "endRaw": "12:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 11,
+          "registered": 12,
           "capacity": 300,
-          "spotsRemaining": 289,
+          "spotsRemaining": 288,
           "rinkId": "kraken"
         },
         {
@@ -1119,9 +979,9 @@
           "endRaw": "3:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 21,
+          "registered": 26,
           "capacity": 300,
-          "spotsRemaining": 279,
+          "spotsRemaining": 274,
           "rinkId": "kraken"
         },
         {
@@ -1133,9 +993,9 @@
           "endRaw": "5:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 7,
+          "registered": 8,
           "capacity": 300,
-          "spotsRemaining": 293,
+          "spotsRemaining": 292,
           "rinkId": "kraken"
         },
         {
@@ -1147,9 +1007,9 @@
           "endRaw": "12:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 6,
+          "registered": 8,
           "capacity": 300,
-          "spotsRemaining": 294,
+          "spotsRemaining": 292,
           "rinkId": "kraken"
         },
         {
@@ -1161,9 +1021,9 @@
           "endRaw": "3:00pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 19,
+          "registered": 21,
           "capacity": 300,
-          "spotsRemaining": 281,
+          "spotsRemaining": 279,
           "rinkId": "kraken"
         },
         {
@@ -1175,9 +1035,9 @@
           "endRaw": "5:30pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 9,
+          "registered": 10,
           "capacity": 300,
-          "spotsRemaining": 291,
+          "spotsRemaining": 290,
           "rinkId": "kraken"
         },
         {
@@ -1203,9 +1063,9 @@
           "endRaw": "1:15pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 10,
+          "registered": 13,
           "capacity": 300,
-          "spotsRemaining": 290,
+          "spotsRemaining": 287,
           "rinkId": "kraken"
         },
         {
@@ -1217,9 +1077,9 @@
           "endRaw": "3:45pm",
           "location": "Kraken Community Iceplex",
           "price": 16.29,
-          "registered": 16,
+          "registered": 21,
           "capacity": 300,
-          "spotsRemaining": 284,
+          "spotsRemaining": 279,
           "rinkId": "kraken"
         },
         {
@@ -1318,6 +1178,20 @@
           "registered": 1,
           "capacity": 300,
           "spotsRemaining": 299,
+          "rinkId": "kraken"
+        },
+        {
+          "name": "Public Skate Matinee (M-F only)",
+          "date": "Jan 5 2027",
+          "start": "Jan 5 2027 12:30pm",
+          "end": "Jan 5 2027 2:00pm",
+          "startRaw": "12:30pm",
+          "endRaw": "2:00pm",
+          "location": "Kraken Community Iceplex",
+          "price": 16.29,
+          "registered": 0,
+          "capacity": 300,
+          "spotsRemaining": 300,
           "rinkId": "kraken"
         }
       ],
